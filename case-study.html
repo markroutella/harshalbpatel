@@ -23,17 +23,21 @@
     </div>
   </header>
 
+  <!-- Mobile reading-progress bar (collapsed rail) -->
+  <div class="cs-progress" aria-hidden="true"><span class="cs-progress__fill"></span></div>
+
   <main id="main">
 
-    <!-- Back to work -->
+    <!-- ===================================================================
+         FULL-WIDTH TOP ZONE
+         =================================================================== -->
     <div class="wrap" style="padding-top: var(--space-6);">
       <a class="back" href="index.html#work"><span class="arrow" aria-hidden="true">←</span> Back to work</a>
     </div>
 
-    <!-- Snapshot -->
     <section class="cs-hero wrap" aria-labelledby="cs-title">
-      <p class="eyebrow">Johnson Controls · Enterprise UX</p>
-      <h1 class="cs-hero__title" id="cs-title">Unifying a fragmented building operations platform.</h1>
+      <p class="eyebrow">Case study</p>
+      <h1 class="cs-hero__title" id="cs-title">One console to run a building — four systems, finally in sync.</h1>
 
       <dl class="snapshot">
         <div>
@@ -46,7 +50,7 @@
         </div>
         <div>
           <dt>Timeline</dt>
-          <dd>9 months, 2024</dd>
+          <dd>9 months · 2024</dd>
         </div>
         <div>
           <dt>Outcome</dt>
@@ -55,182 +59,349 @@
       </dl>
     </section>
 
-    <!-- Team & role -->
-    <section class="section--tight wrap">
-      <div class="cs-block">
-        <h2 class="eyebrow">Team &amp; role</h2>
-        <div class="cs-block__body">
+    <!-- Full-width hero (gray placeholder) -->
+    <div class="cs-hero-media">
+      <div class="ph" data-label="Unified operations console — hero"></div>
+    </div>
+
+    <!-- ===================================================================
+         TWO-COLUMN BODY
+         =================================================================== -->
+    <div class="wrap cs-layout">
+
+      <!-- Sticky left rail -->
+      <aside class="cs-rail" aria-label="Case study summary and contents">
+        <div class="takeaways">
+          <p class="takeaways__label">Key takeaways</p>
+          <ul class="takeaways__list">
+            <li>Unified four consoles into one event-driven shell.</li>
+            <li>Made every sync recoverable, not just successful.</li>
+            <li>Cut alarm resolution time by 38%, zero retraining.</li>
+          </ul>
+        </div>
+
+        <nav class="onthispage" aria-label="On this page">
+          <p class="onthispage__label">On this page</p>
+          <ul>
+            <li><a href="#team-role" class="onthispage__link">Team &amp; role</a></li>
+            <li><a href="#brief" class="onthispage__link">The brief</a></li>
+            <li><a href="#problem" class="onthispage__link">The problem</a></li>
+            <li><a href="#decisions" class="onthispage__link">Key decisions</a></li>
+            <li><a href="#work" class="onthispage__link">The work</a></li>
+            <li><a href="#impact" class="onthispage__link">Impact</a></li>
+            <li><a href="#learnings" class="onthispage__link">Learnings</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Reading column -->
+      <div class="cs-reading">
+
+        <!-- Team & role -->
+        <section class="cs-section" id="team-role" aria-labelledby="team-role-title">
+          <p class="eyebrow" id="team-role-title">Team &amp; role</p>
           <p class="lead">
-            I led design for a six-person squad: two engineers, a researcher, a PM, and a
+            I led design for a six-person squad — two engineers, a researcher, a PM, and a
             facilities domain expert who had run plants for thirty years.
           </p>
           <p>
-            As lead, I owned the end-to-end experience — from the first contextual inquiries on
-            site to the final design-system handoff. I also acted as the translator between the
-            facilities operators who lived in the product and the platform team who built it,
-            two groups that had quietly stopped talking to each other.
+            As lead I owned the experience end to end: from the first contextual inquiries
+            on site to the final design-system handoff. I also acted as translator between
+            the operators who lived in the product and the platform team who built it — two
+            groups that had quietly stopped talking to each other.
           </p>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- The brief -->
-    <section class="section--tight wrap">
-      <div class="cs-block">
-        <h2 class="eyebrow">The brief</h2>
-        <div class="cs-block__body">
+        <!-- The brief -->
+        <section class="cs-section" id="brief" aria-labelledby="brief-title">
+          <p class="eyebrow" id="brief-title">The brief</p>
           <p>
-            Johnson Controls had grown by acquisition. The result was four separate consoles for
-            running a single building — one for HVAC, one for access, one for energy, one for
-            alarms — each with its own login, language, and mental model.
+            Johnson Controls had grown by acquisition. The result was four separate consoles
+            for running a single building — one for HVAC, one for access, one for energy, one
+            for alarms — each with its own login, language, and mental model.
           </p>
           <p>
-            The brief was deceptively simple: bring them together without retraining ten thousand
-            operators or rewriting fifteen years of backend. Unify the experience, not the codebase.
+            The brief was deceptively simple: bring them together without retraining ten
+            thousand operators or rewriting fifteen years of backend. Unify the experience,
+            not the codebase.
           </p>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- The problem — big stat + quote -->
-    <section class="section wrap" aria-labelledby="problem-title">
-      <p class="eyebrow" id="problem-title">The problem</p>
-      <div class="problem" style="margin-top: var(--space-6);">
-        <div class="problem__stat">
-          <p class="stat__num"><span class="accent">4</span> consoles</p>
-          <p class="stat__label">to resolve one alarm — operators averaged six context switches before acting.</p>
-        </div>
-        <blockquote>
-          “By the time I’ve logged into the third system, I’ve forgotten what the alarm was for.
-          So we just keep a paper notebook.”
-          <cite>— Facilities operator, ride-along, week 2</cite>
-        </blockquote>
-      </div>
-    </section>
+        <!-- The problem — big stat + pull-quote -->
+        <section class="cs-section" id="problem" aria-labelledby="problem-title">
+          <p class="eyebrow" id="problem-title">The problem</p>
+          <div class="problem">
+            <div class="problem__stat">
+              <p class="stat__num"><span class="accent">4</span> consoles</p>
+              <p class="stat__label">to resolve one alarm — operators averaged six context switches before acting.</p>
+            </div>
+            <blockquote>
+              “By the time I’ve logged into the third system, I’ve forgotten what the alarm
+              was for. So we just keep a paper notebook.”
+              <cite>— Facilities operator, ride-along, week 2</cite>
+            </blockquote>
+          </div>
+        </section>
 
-    <!-- Key decisions — step-flow -->
-    <section class="section--tight wrap" aria-labelledby="decisions-title">
-      <p class="eyebrow" id="decisions-title">Key decisions</p>
-      <div class="steps" style="margin-top: var(--space-6);">
-        <div class="step">
-          <h3 class="step__title">Map the day</h3>
-          <p class="step__desc">Shadowed operators to chart the real path of an alarm, not the org chart.</p>
-        </div>
-        <div class="step">
-          <h3 class="step__title">One surface</h3>
-          <p class="step__desc">Chose a single event-driven shell over four tabbed consoles.</p>
-        </div>
-        <div class="step">
-          <h3 class="step__title">Shared language</h3>
-          <p class="step__desc">Built a vocabulary all four systems could map into without rewrites.</p>
-        </div>
-        <div class="step">
-          <h3 class="step__title">Phase the rollout</h3>
-          <p class="step__desc">Shipped the alarm flow first to earn trust before touching the rest.</p>
-        </div>
-      </div>
-    </section>
+        <!-- Key decisions + 5-step flow -->
+        <section class="cs-section" id="decisions" aria-labelledby="decisions-title">
+          <p class="eyebrow" id="decisions-title">Key decisions</p>
 
-    <!-- The work — placeholder visuals with tile hover -->
-    <section class="section wrap" aria-labelledby="work-title">
-      <p class="eyebrow" id="work-title">The work</p>
-      <div class="visuals" style="margin-top: var(--space-6);">
-        <figure class="visual visual--wide tile" tabindex="0">
-          <div class="ph visual__media" data-label="Unified operations console"></div>
-          <span class="tile__metric">One surface · 0 logins</span>
-          <figcaption class="visual__cap">The unified operations shell — every system, one event timeline.</figcaption>
-        </figure>
+          <ol class="decisions">
+            <li class="decision decision--lead">
+              <h3 class="decision__title">Connect systems, don’t merge them.</h3>
+              <p class="decision__body">
+                Rather than a multi-year backend rewrite, we let operators connect each
+                subsystem into one shell through a guided sync — every system keeps its
+                source of truth, the shell keeps them reconciled.
+              </p>
+            </li>
+            <li class="decision">
+              <h3 class="decision__title">A shared vocabulary layer.</h3>
+              <p class="decision__body">A mapping all four systems translate into, so an alarm means the same thing everywhere.</p>
+            </li>
+            <li class="decision">
+              <h3 class="decision__title">Recoverable by default.</h3>
+              <p class="decision__body">Design for the partial and failed sync first — the happy path takes care of itself.</p>
+            </li>
+            <li class="decision">
+              <h3 class="decision__title">Phase the rollout.</h3>
+              <p class="decision__body">Ship the alarm flow first to earn trust before touching anything else.</p>
+            </li>
+          </ol>
 
-        <figure class="visual visual--half tile" tabindex="0">
-          <div class="ph visual__media" data-label="Alarm triage flow"></div>
-          <span class="tile__metric">−38% task time</span>
-          <figcaption class="visual__cap">Alarm triage, collapsed from four screens to one.</figcaption>
-        </figure>
+          <!-- Horizontal 5-step flow -->
+          <p class="flow__caption">Connecting a subsystem, end to end:</p>
+          <ol class="flow" aria-label="Subsystem connection flow">
+            <li class="flow__step"><span class="flow__n">1</span><span class="flow__label">Select</span></li>
+            <li class="flow__step"><span class="flow__n">2</span><span class="flow__label">Connect</span></li>
+            <li class="flow__step"><span class="flow__n">3</span><span class="flow__label">Share</span></li>
+            <li class="flow__step"><span class="flow__n">4</span><span class="flow__label">Map &amp; reconcile</span></li>
+            <li class="flow__step flow__step--done"><span class="flow__n" aria-hidden="true">✓</span><span class="flow__label">Synced</span></li>
+          </ol>
+        </section>
 
-        <figure class="visual visual--half tile" tabindex="0">
-          <div class="ph visual__media" data-label="iPad field view"></div>
-          <span class="tile__metric">+22 NPS</span>
-          <figcaption class="visual__cap">The field view operators carry on rounds.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- Impact — four metrics -->
-    <section class="section--tight wrap" aria-labelledby="impact-title">
-      <p class="eyebrow" id="impact-title">Impact</p>
-      <div class="metrics" style="margin-top: var(--space-6);">
-        <div class="metric">
-          <p class="metric__num"><span class="accent">−38%</span></p>
-          <p class="metric__label">median time to resolve an alarm.</p>
-        </div>
-        <div class="metric">
-          <p class="metric__num">4 → <span class="accent">1</span></p>
-          <p class="metric__label">consoles operators sign into per shift.</p>
-        </div>
-        <div class="metric">
-          <p class="metric__num"><span class="accent">+22</span></p>
-          <p class="metric__label">point lift in operator satisfaction (NPS).</p>
-        </div>
-        <div class="metric">
-          <p class="metric__num"><span class="accent">9k</span></p>
-          <p class="metric__label">operators onboarded with no formal retraining.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Learnings — three columns -->
-    <section class="section wrap" aria-labelledby="learn-title">
-      <p class="eyebrow" id="learn-title">Learnings</p>
-      <div class="learnings" style="margin-top: var(--space-6);">
-        <div class="learning">
-          <p class="learning__n">01</p>
-          <h3 class="learning__title">Unify the experience, not the stack.</h3>
-          <p class="learning__body">
-            We never merged the backends. A shared language layer was enough to make four systems
-            feel like one — and it shipped years sooner.
+        <!-- The work -->
+        <section class="cs-section" id="work" aria-labelledby="work-title">
+          <p class="eyebrow" id="work-title">The work</p>
+          <p class="lead">
+            The mechanism beneath the unified console is a sync engine. Three things had to
+            feel effortless: setting it up, keeping it running, and recovering when a system
+            inevitably dropped.
           </p>
-        </div>
-        <div class="learning">
-          <p class="learning__n">02</p>
-          <h3 class="learning__title">The paper notebook is the spec.</h3>
-          <p class="learning__body">
-            Every workaround operators invented was a requirement in disguise. We designed toward
-            the notebook, not away from it.
+
+          <!-- Lifecycle diagram (Setup → Sync → Manage) -->
+          <h3 class="work__h">The sync lifecycle</h3>
+          <div class="lifecycle" role="group" aria-label="Sync lifecycle: setup, sync, manage">
+            <div class="phase">
+              <p class="phase__step">Phase 01</p>
+              <h4 class="phase__title">Setup</h4>
+              <p class="phase__desc">Operator connects a subsystem and scopes what it shares.</p>
+              <ul class="phase__tags">
+                <li class="state-tag state-tag--neutral">Select source</li>
+                <li class="state-tag state-tag--neutral">Authorize</li>
+                <li class="state-tag state-tag--neutral">Scope data</li>
+              </ul>
+            </div>
+            <div class="lifecycle__arrow" aria-hidden="true">→</div>
+            <div class="phase">
+              <p class="phase__step">Phase 02</p>
+              <h4 class="phase__title">Sync</h4>
+              <p class="phase__desc">Data points map across systems and reconcile on a schedule.</p>
+              <ul class="phase__tags">
+                <li class="state-tag state-tag--ok">Reconciling</li>
+                <li class="state-tag state-tag--ok">Live</li>
+                <li class="state-tag state-tag--warn">Partial</li>
+              </ul>
+            </div>
+            <div class="lifecycle__arrow" aria-hidden="true">→</div>
+            <div class="phase">
+              <p class="phase__step">Phase 03</p>
+              <h4 class="phase__title">Manage</h4>
+              <p class="phase__desc">Operators monitor health and repair drops without leaving the shell.</p>
+              <ul class="phase__tags">
+                <li class="state-tag state-tag--ok">Healthy</li>
+                <li class="state-tag state-tag--warn">Needs review</li>
+                <li class="state-tag state-tag--err">Reconnect</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Making failure recoverable -->
+          <h3 class="work__h">Making failure recoverable</h3>
+          <p>
+            A sync across legacy systems will partly fail — that is the normal case, not the
+            exception. So the result screen never just says “done.” It shows exactly what
+            landed, what didn’t, and the one action to fix it.
           </p>
-        </div>
-        <div class="learning">
-          <p class="learning__n">03</p>
-          <h3 class="learning__title">Earn the next screen.</h3>
-          <p class="learning__body">
-            Shipping the alarm flow first bought the trust we needed to change everything else.
-            Sequence is a design decision.
+
+          <div class="recoverable">
+            <!-- Status chip legend -->
+            <ul class="chips" aria-label="Sync status legend">
+              <li class="status status--ok"><span class="status__dot"></span>Connected</li>
+              <li class="status status--prog"><span class="status__dot"></span>In progress</li>
+              <li class="status status--warn"><span class="status__dot"></span>Partial</li>
+              <li class="status status--err"><span class="status__dot"></span>Failed</li>
+            </ul>
+
+            <!-- Native sync-result screen -->
+            <div class="screen" role="img" aria-label="Sync result screen showing four building subsystems with their sync status">
+              <div class="screen__bar" aria-hidden="true">
+                <span class="screen__dot"></span><span class="screen__dot"></span><span class="screen__dot"></span>
+                <span class="screen__addr">operations.jci · sync</span>
+              </div>
+              <div class="screen__body">
+                <div class="screen__head">
+                  <div>
+                    <p class="screen__title">Sync complete with issues</p>
+                    <p class="screen__sub">4 systems · 2,418 points reconciled · just now</p>
+                  </div>
+                  <div class="screen__summary" aria-hidden="true">
+                    <svg viewBox="0 0 36 36" class="ring" width="44" height="44">
+                      <circle class="ring__track" cx="18" cy="18" r="15.5" />
+                      <circle class="ring__fill" cx="18" cy="18" r="15.5" />
+                    </svg>
+                    <span class="ring__num">75%</span>
+                  </div>
+                </div>
+
+                <ul class="rows">
+                  <li class="row">
+                    <span class="row__name">HVAC controllers</span>
+                    <span class="row__meta">1,204 points</span>
+                    <span class="status status--ok"><span class="status__dot"></span>Connected</span>
+                  </li>
+                  <li class="row">
+                    <span class="row__name">Access control</span>
+                    <span class="row__meta">812 points</span>
+                    <span class="status status--ok"><span class="status__dot"></span>Connected</span>
+                  </li>
+                  <li class="row">
+                    <span class="row__name">Energy metering</span>
+                    <span class="row__meta">386 of 540 points</span>
+                    <span class="status status--warn"><span class="status__dot"></span>Partial</span>
+                  </li>
+                  <li class="row">
+                    <span class="row__name">Fire &amp; alarms</span>
+                    <span class="row__meta">timed out</span>
+                    <span class="status status--err"><span class="status__dot"></span>Failed</span>
+                  </li>
+                </ul>
+
+                <div class="screen__foot">
+                  <p class="screen__hint">2 systems need attention.</p>
+                  <button class="btn" type="button">Retry failed</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Production vs refined comparison -->
+          <h3 class="work__h">Production vs. refined</h3>
+          <p>
+            The shipped build proved the model; the refined pass earned its trust. Same
+            information, calmer hierarchy — status moves from a wall of red to a single
+            clear next step.
           </p>
-        </div>
-      </div>
-    </section>
+          <div class="compare">
+            <figure class="compare__item">
+              <div class="ph compare__media" data-label="Production build"></div>
+              <figcaption class="compare__cap">Production — what shipped to the first sites.</figcaption>
+            </figure>
+            <figure class="compare__item">
+              <div class="ph compare__media" data-label="Refined build"></div>
+              <figcaption class="compare__cap">Refined — after two rounds of on-site testing.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Collapsible full flow -->
+          <details class="fullflow">
+            <summary class="fullflow__summary">
+              <span>Full flow — every screen, start to finish</span>
+              <span class="fullflow__icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="fullflow__body">
+              <ol class="flow flow--long" aria-label="Complete connection flow">
+                <li class="flow__step"><span class="flow__n">1</span><span class="flow__label">Select source</span></li>
+                <li class="flow__step"><span class="flow__n">2</span><span class="flow__label">Authorize</span></li>
+                <li class="flow__step"><span class="flow__n">3</span><span class="flow__label">Scope data</span></li>
+                <li class="flow__step"><span class="flow__n">4</span><span class="flow__label">Map fields</span></li>
+                <li class="flow__step"><span class="flow__n">5</span><span class="flow__label">Reconcile</span></li>
+                <li class="flow__step"><span class="flow__n">6</span><span class="flow__label">Review issues</span></li>
+                <li class="flow__step flow__step--done"><span class="flow__n" aria-hidden="true">✓</span><span class="flow__label">Synced</span></li>
+              </ol>
+              <p class="fullflow__note">
+                Each step is independently resumable: an operator can close the laptop at
+                “Reconcile,” walk the floor, and pick the sync back up exactly where it
+                paused — no restart, no lost mapping.
+              </p>
+            </div>
+          </details>
+        </section>
+
+        <!-- Impact -->
+        <section class="cs-section" id="impact" aria-labelledby="impact-title">
+          <p class="eyebrow" id="impact-title">Impact</p>
+          <div class="metrics">
+            <div class="metric">
+              <p class="metric__num"><span class="accent">−38%</span></p>
+              <p class="metric__label">median time to resolve an alarm.</p>
+            </div>
+            <div class="metric">
+              <p class="metric__num">4 → <span class="accent">1</span></p>
+              <p class="metric__label">consoles operators sign into per shift.</p>
+            </div>
+            <div class="metric">
+              <p class="metric__num"><span class="accent">+22</span></p>
+              <p class="metric__label">point lift in operator satisfaction (NPS).</p>
+            </div>
+            <div class="metric">
+              <p class="metric__num"><span class="accent">9k</span></p>
+              <p class="metric__label">operators onboarded with no formal retraining.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Learnings -->
+        <section class="cs-section" id="learnings" aria-labelledby="learn-title">
+          <p class="eyebrow" id="learn-title">Learnings</p>
+          <div class="learnings">
+            <div class="learning">
+              <p class="learning__n">01</p>
+              <h3 class="learning__title">Unify the experience, not the stack.</h3>
+              <p class="learning__body">
+                We never merged the backends. A shared language layer made four systems feel
+                like one — and shipped years sooner.
+              </p>
+            </div>
+            <div class="learning">
+              <p class="learning__n">02</p>
+              <h3 class="learning__title">Design for the failed state first.</h3>
+              <p class="learning__body">
+                The recoverable sync screen became the most-praised part of the product.
+                The happy path was never where trust was won or lost.
+              </p>
+            </div>
+            <div class="learning">
+              <p class="learning__n">03</p>
+              <h3 class="learning__title">Earn the next screen.</h3>
+              <p class="learning__body">
+                Shipping the alarm flow first bought the trust to change everything else.
+                Sequence is a design decision.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div><!-- /cs-reading -->
+    </div><!-- /cs-layout -->
 
     <!-- Case-study footer -->
     <footer class="cs-foot">
       <div class="wrap section">
-        <div class="cs-foot__tags">
-          <span class="chip">Enterprise UX</span>
-          <span class="chip">Design systems</span>
-          <span class="chip">Built environment</span>
+        <div class="cs-foot__nav">
+          <a class="link" href="index.html#work">← All work</a>
         </div>
 
-        <!-- Related reading, two-up -->
-        <div class="related">
-          <a class="related__item" href="index.html#writing">
-            <p class="related__kicker">Related reading</p>
-            <h3 class="related__title">Load-bearing decisions in product design</h3>
-          </a>
-          <a class="related__item" href="index.html#writing">
-            <p class="related__kicker">Related reading</p>
-            <h3 class="related__title">What buildings taught me about onboarding</h3>
-          </a>
-        </div>
-
-        <!-- Next project — prominent -->
         <a class="next" href="case-study.html">
           <p class="next__kicker">Next project</p>
           <h2 class="next__title">Tenant experience app <span class="arrow" aria-hidden="true">→</span></h2>
